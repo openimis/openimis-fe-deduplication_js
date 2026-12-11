@@ -47,7 +47,7 @@ function DeduplicationSummaryDialog({
             width: 900,
             maxWidth: 900,
           },
-        }
+        },
       }}
     >
       <DialogTitle
